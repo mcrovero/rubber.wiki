@@ -1,12 +1,4 @@
-Firstly add the dependency to your pubspec.yaml
-```yaml
-dependencies:
-  rubber: ^0.1.1
-```
-And import it with:
-```dart
-import 'package:rubber/rubber.dart';
-```
+Firstly add the dependency to your project as explained [here](https://pub.dartlang.org/packages/rubber#-installing-tab-)
 Now add the *SingleTickerProviderStateMixin* to the State containing the bottomsheet.
 ```dart
 class _MyHomePageState extends State<MyHomePage> with SingleTickerProviderStateMixin {
