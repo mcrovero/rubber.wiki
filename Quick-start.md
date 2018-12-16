@@ -1,8 +1,12 @@
-First add the dependency to your project as explained [here](https://pub.dartlang.org/packages/rubber#-installing-tab-), then add the *SingleTickerProviderStateMixin* to the State containing the bottomsheet.
+First add the dependency to your project as explained [here](https://pub.dartlang.org/packages/rubber#-installing-tab-). 
+
+To get the animation ticker add *SingleTickerProviderStateMixin* to the State containing the bottomsheet.
 ```dart
 class _MyHomePageState extends State<MyHomePage> with SingleTickerProviderStateMixin {
     ...
 ```
+> *SingleTickerProviderStateMixin* Provides a single [Ticker] that is configured to only tick while the current tree is enabled, as defined by [TickerMode].
+
 Then create the RubberAnimationController object that controls the bottomsheet animation.
 ```dart
 @override
