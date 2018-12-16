@@ -1,5 +1,4 @@
-First add the dependency to your project as explained [here](https://pub.dartlang.org/packages/rubber#-installing-tab-).
-Now add the *SingleTickerProviderStateMixin* to the State containing the bottomsheet.
+First add the dependency to your project as explained [here](https://pub.dartlang.org/packages/rubber#-installing-tab-), then add the *SingleTickerProviderStateMixin* to the State containing the bottomsheet.
 ```dart
 class _MyHomePageState extends State<MyHomePage> with SingleTickerProviderStateMixin {
     ...
