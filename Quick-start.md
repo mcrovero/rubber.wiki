@@ -7,7 +7,7 @@ class _MyHomePageState extends State<MyHomePage> with SingleTickerProviderStateM
 ```
 > *SingleTickerProviderStateMixin* Provides a single [Ticker] that is configured to only tick while the current tree is enabled, as defined by [TickerMode].
 
-Then create the RubberAnimationController object that controls the bottomsheet animation.
+Then create the RubberAnimationController object that controls the bottomsheet animation. (See [[Animation controller]])
 ```dart
 @override
   void initState() {
@@ -20,8 +20,8 @@ Then create the RubberAnimationController object that controls the bottomsheet a
 And finally add the bottomsheet to our layout with:
 ```dart
 RubberBottomSheet(
-    lowerLayer: _getLowerLayer(), // The underlying page
-    upperLayer: _getUpperLayer(), // The bottomsheet content
+    lowerLayer: _getLowerLayer(), // The underlying page (Widget)
+    upperLayer: _getUpperLayer(), // The bottomsheet content (Widget)
     animationController: _controller, // The one we created earlier
 )
 ```
