@@ -30,11 +30,17 @@ final SpringDescription _mySpringDescription = SpringDescription.withDampingRati
 
 To interact with the animation controller you can use: 
 ```dart
-// Animate the bottomsheet to that state with spring animation (value = upperBound,lowerBound,halfBound)
-_controller.launchTo(value); 
+// Animate the bottomsheet with spring animation to a certain state:
+// - AnimationState.expanded
+// - AnimaitonState.half_expanded
+// - AnimaitonState.collapsed
+_controller.launchTo(animationState); 
 
 // For linear animation
 _controller.expand();
 _controller.halfExpand();
 _controller.collapse();
+
+// To hide or show the bottomsheet
+_controller.visibility = true; //false
 ```
