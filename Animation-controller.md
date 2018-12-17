@@ -12,10 +12,18 @@ _controller = RubberAnimationController(
 The halfBound parameter is optional, if not defined the bottomsheet will anchor only to the lower and upper bounds.
 The springDescription, also optional, changes the physics behind the fling animation.
 ```dart
+// Default spring description
 final SpringDescription _mySpringDescription = SpringDescription.withDampingRatio(
   mass: 1.5, // The weight of the bottomsheet
   stiffness: 300.0, // Defines the spring constant
   ratio: 0.4, // The damping ratio
+);
+
+// A possible alternative with no bounce
+final SpringDescription _mySpringDescription = SpringDescription.withDampingRatio(
+  mass: 1.0,
+  stiffness: 500.0,
+  ratio: 1.0,
 );
 ```
 ...more at [Andorid Developers](https://developer.android.com/guide/topics/graphics/spring-animation#setting-properties)
