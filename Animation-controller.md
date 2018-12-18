@@ -2,9 +2,10 @@ The animation controller is responsible for the state of the bottomsheet and the
 ```dart
 _controller = RubberAnimationController(
     vsync: this,
-    lowerBound: 0.15, // The percentage at which the bottomsheet is collapsed
-    halfBound: 0.5, // The percentage when half expanded
-    upperBound: 0.9, // The percentage when expanded
+    dismissable: false, // if true, when the bottomsheet reaches the lowerbound the animation stops
+    lowerBound: AnimationController(pixels: 100), // The value at which the bottomsheet is collapsed
+    halfBound: AnimationController(pixels: 300), // The value when half expanded
+    upperBound: AnimationController(percentage: 0.9), // The value when expanded
     duration: Duration(milliseconds: 200), // The animation duration
     springDescription: _mySpringDescription
 );
