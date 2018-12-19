@@ -1,3 +1,5 @@
+> In this section we're implementing the bare minimum to start using Rubber, for further customizations see [[Animation controller]] and [[Bottom navigation]].
+
 First add the dependency to your project as explained [here](https://pub.dartlang.org/packages/rubber#-installing-tab-). 
 
 To get the animation ticker add *SingleTickerProviderStateMixin* to the State containing the bottomsheet.
