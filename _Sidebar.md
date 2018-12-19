@@ -2,4 +2,6 @@
 
 [[Animation controller]]
 
+[[Bottom navigation]]
+
 [[BottomSheetScope]]
