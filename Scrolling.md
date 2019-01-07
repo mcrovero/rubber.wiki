@@ -1,3 +1,5 @@
+> Follow these steps on the [example](https://github.com/mcrovero/rubber/wiki/Scrolling)
+
 To enable the scrolling inside our bottom sheet we need to pass the scrolling management to the widget.
 
 First create the scroll controller in the state of your stateful widget.
